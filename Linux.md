@@ -44,7 +44,7 @@ sudo apt install ./zapret-zen-v<version>-linux-x86_64.deb
 # Fedora / RHEL
 sudo dnf install ./zapret-zen-v<version>-linux-x86_64.rpm
 
-# Универсальный архив
+# Портативный архив
 tar -xzf zapret-zen-v<version>-linux-x86_64.tar.gz
 ./zapret-zen-<version>-linux-x86_64/zapret-zen
 ```
